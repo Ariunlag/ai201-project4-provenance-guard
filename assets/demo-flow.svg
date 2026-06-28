@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0f172a"/>
+  <rect x="60" y="50" width="1080" height="600" rx="24" fill="#111827" stroke="#38bdf8" stroke-width="3"/>
+  <text x="600" y="110" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#f8fafc">Provenance Guard Demo Flow</text>
+  <text x="600" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">Example submission, confidence score, transparency label, and appeal workflow</text>
+
+  <rect x="120" y="190" width="260" height="140" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="250" y="235" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#fbbf24">POST /submit</text>
+  <text x="250" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e2e8f0">Input text + creator ID</text>
+  <text x="250" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e2e8f0">Returns confidence + label</text>
+
+  <rect x="470" y="190" width="260" height="140" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="600" y="235" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#4ade80">Signals</text>
+  <text x="600" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e2e8f0">LLM signal + stylometric signal</text>
+  <text x="600" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e2e8f0">Combined into one score</text>
+
+  <rect x="820" y="190" width="260" height="140" rx="16" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+  <text x="950" y="235" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#60a5fa">Response</text>
+  <text x="950" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e2e8f0">Attribution: likely_human</text>
+  <text x="950" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e2e8f0">Label: plain-language text</text>
+
+  <path d="M380 260 L470 260" stroke="#f8fafc" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M730 260 L820 260" stroke="#f8fafc" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="260" y="420" width="680" height="160" rx="16" fill="#172554" stroke="#f472b6" stroke-width="2"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#f472b6">Appeal flow</text>
+  <text x="600" y="510" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#e2e8f0">POST /appeal with content_id + creator reasoning</text>
+  <text x="600" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#e2e8f0">Status changes to under_review and the reason is stored in the log</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f8fafc"/>
+    </marker>
+  </defs>
+</svg>
